@@ -1,0 +1,30 @@
+import random
+import time
+
+print("Угадай число от 1 до 20")
+
+number = random.randint(1, 20)
+
+start = time.time()
+
+attempts = 0
+
+while True:
+    try:
+        guess = int(input("Введите число: "))
+        attempts += 1
+
+        if guess < number:
+            print("Больше.")
+        elif guess > number:
+            print("Меньше.")
+        else:
+            end = time.time()
+            over = round(end - start)
+            print(f"Вы угадали число за {attempts} попыток.")
+            print(f"Вы потратили {over} секунд.")
+            break
+    except ValueError:
+        print("Не правильное число.")
+
+        d

@@ -1,0 +1,164 @@
+Вот список основных команд Git с кратким описанием их использования:
+
+### Основные команды Git
+
+1. Настройка Git:
+     git config --global user.name "Your Name"
+   git config --global user.email "your_email@example.com"
+   
+2. Создание нового репозитория:
+     git init
+   
+3. Клонирование существующего репозитория:
+     git clone https://github.com/user/repository.git
+   
+4. Просмотр статуса репозитория:
+     git status
+   
+5. Добавление файлов в индекс (стейджинг):
+     git add filename
+   git add .
+   
+6. Создание коммита:
+     git commit -m "Commit message"
+   
+7. Просмотр истории коммитов:
+     git log
+   
+8. Просмотр короткой истории коммитов:
+     git log --oneline
+   
+9. Просмотр разницы между версиями файлов:
+     git diff
+   
+10. Просмотр разницы между индексом и последним коммитом:
+       git diff --staged
+    
+11. Список всех веток:
+       git branch
+    
+12. Создание новой ветки:
+       git branch branch_name
+    
+13. Переключение на другую ветку:
+       git checkout branch_name
+    
+14. Создание новой ветки и переключение на нее:
+       git checkout -b branch_name
+    
+15. Слияние веток:
+       git merge branch_name
+    
+16. Удаление ветки:
+       git branch -d branch_name
+    
+17. Удаление ветки принудительно:
+       git branch -D branch_name
+    
+18. Просмотр удаленных репозиториев:
+       git remote -v
+    
+19. Добавление удаленного репозитория:
+       git remote add origin https://github.com/user/repository.git
+    
+20. Удаление удаленного репозитория:
+       git remote remove origin
+    
+21. Получение изменений из удаленного репозитория:
+       git fetch origin
+    
+22. Слияние изменений из удаленного репозитория:
+       git merge origin/master
+    
+23. Получение и слияние изменений из удаленного репозитория:
+       git pull origin master
+    
+24. Отправка изменений в удаленный репозиторий:
+       git push origin master
+    
+25. Просмотр коммитов и изменений в формате графа:
+       git log --graph --oneline --all
+    
+26. Отмена добавления файлов в индекс:
+       git reset HEAD filename
+    
+27. Отмена изменений в файле:
+       git checkout -- filename
+    
+28. Изменение последнего коммита (например, для исправления сообщения):
+       git commit --amend
+    
+29. Резет (отмена) коммитов:
+    - Мягкий резет (сохранение изменений):
+           git reset --soft HEAD^
+          - Смешанный резет (сохранение изменений в рабочем каталоге):
+           git reset --mixed HEAD^
+          - Жесткий резет (удаление изменений):
+           git reset --hard HEAD^
+      
+30. Удаление файла из репозитория и рабочего каталога:
+       git rm filename
+    
+31. Переименование файла:
+       git mv old_filename new_filename
+    
+32. Игнорирование файлов с помощью .gitignore:
+    - Создайте файл .gitignore в корне репозитория и добавьте файлы или каталоги, которые нужно игнорировать.
+       # Пример содержимого .gitignore
+    *.log
+    *.tmp
+    /node_modules
+    
+### Продвинутые команды Git
+
+1. Создание тега:
+     git tag tag_name
+   
+2. Просмотр всех тегов:
+     git tag
+   
+3. Удаление тега:
+     git tag -d tag_name
+   
+4. Отправка тега в удаленный репозиторий:
+     git push origin tag_name
+   
+5. Восстановление удаленного файла:
+     git checkout HEAD^ -- filename
+   
+6. Восстановление конкретного коммита:
+     git revert commit_hash
+   
+7. Слияние с разрешением конфликтов:
+     git merge branch_name
+   # Разрешите конфликты в файлах
+   git add resolved_filename
+   git commit
+   
+8. Ребейз (перебазирование) ветки:
+     git rebase branch_name
+   
+9. Прерывание ребейза:
+     git rebase --abort
+   
+10. Продолжение ребейза после разрешения конфликтов:
+       git rebase --continue
+    
+11. Интерактивный ребейз:
+       git rebase -i HEAD~n
+    # где n - количество последних коммитов для интерактивного редактирования
+    
+12. Просмотр состояния stashed изменений:
+       git stash list
+    
+13. Сохранение изменений в stash:
+       git stash
+    
+14. Применение stashed изменений:
+       git stash apply
+    
+15. Применение и удаление stashed изменений:
+       git stash pop
+    
+16. Удаление всех stash:
+       git stash clea
